@@ -1,0 +1,3 @@
+/Users/mertkaratas/CLionProjects/untitled8/cmake-build-debug/CMakeFiles/untitled8.dir
+/Users/mertkaratas/CLionProjects/untitled8/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/mertkaratas/CLionProjects/untitled8/cmake-build-debug/CMakeFiles/rebuild_cache.dir
